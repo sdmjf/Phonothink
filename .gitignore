@@ -1,0 +1,27 @@
+# Model weights, adapters, and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.gguf
+*.onnx
+checkpoints/
+checkpoint-*/
+final_lora_adapter/
+PhonoThink-Qwen-RL-v2-merged/
+
+# Archives and large generated prediction/split artifacts
+*.tar.gz
+*.tgz
+*.zip
+preds_*.jsonl
+clean_data/
+eval_results/
+
+# Python / Jupyter / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store

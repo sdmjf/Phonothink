@@ -1,0 +1,13 @@
+source,model,xml_valid,step1_locate_acc,step2_pinyin_acc,step3_cand_recall,step4_exact_acc,step4_sentence_acc
+ASR,PhonoThink-Qwen-MIX (SFT),67.96,36.89,28.48,4.53,5.18,5.5
+ASR,PhonoThink-Qwen-RL (Revised),98.71,73.14,56.31,22.65,14.89,15.21
+ASR,Qwen2.5-7B-Instruct (Base),96.76,12.3,0.0,0.0,4.53,4.53
+CIHP,PhonoThink-Qwen-MIX (SFT),55.36,30.36,27.5,11.43,23.57,25.71
+CIHP,PhonoThink-Qwen-RL (Revised),97.5,73.21,67.14,41.07,29.64,35.0
+CIHP,Qwen2.5-7B-Instruct (Base),98.21,18.57,0.0,0.0,21.79,24.29
+CTC,PhonoThink-Qwen-MIX (SFT),50.88,10.96,6.29,2.92,7.46,8.19
+CTC,PhonoThink-Qwen-RL (Revised),96.64,51.46,35.53,27.34,20.76,23.83
+CTC,Qwen2.5-7B-Instruct (Base),97.81,6.87,0.0,0.0,12.57,12.87
+Synthetic,PhonoThink-Qwen-MIX (SFT),57.58,21.21,18.65,8.62,31.47,31.47
+Synthetic,PhonoThink-Qwen-RL (Revised),97.2,94.64,87.18,72.49,64.1,64.57
+Synthetic,Qwen2.5-7B-Instruct (Base),99.3,33.33,0.0,0.0,30.07,30.3

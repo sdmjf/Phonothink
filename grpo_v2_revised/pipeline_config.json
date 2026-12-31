@@ -1,0 +1,57 @@
+{
+  "sft_base_model": "mjfmark/qwen2.5-7b-multi-task-learning-data2221-2epoch",
+  "hf_merged_repo": "mjfmark/PhonoThink-Qwen-RL-v2-merged",
+  "hf_lora_repo": "mjfmark/PhonoThink-Qwen-RL-v2-lora",
+  "hf_backup_repo": "mjfmark/PhonoThink-Qwen-RL-v2",
+  "force_rebuild_data": false,
+  "required_tags": [
+    "step1",
+    "step2",
+    "step3",
+    "step4",
+    "answer"
+  ],
+  "system_prompt": "你是一个精通汉语语音学与上下文语义消歧的专家。给定一个包含同音或近音错别字/谐音词的中文句子，请严格按以下五个XML标签依次完成四步推理并给出最终还原词：\n<step1>词法与语义连贯性分析，并在末尾用“错误词：XXX”明确标出最小错误词单元</step1>\n<step2>将该错误词转换为准确的汉语拼音（含声调）</step2>\n<step3>结合上下文填空属性与拼音近音扩展，生成10个不重复的近音候选词</step3>\n<step4>结合句子语境对比候选词，说明最优选择理由</step4>\n<answer>仅输出最终选定的唯一还原词</answer>",
+  "data_files": {
+    "subtask3": "subtasks_data/context_data - train.csv",
+    "synthetic_rl": "synthetic_data/synthetic_data_train.csv",
+    "synthetic_test": "synthetic_data/synthetic_data_test.csv",
+    "ctc": "authetic_data/CTC.csv",
+    "asr": "authetic_data/ASR.csv",
+    "cihp": "authetic_data/CIHP.csv"
+  },
+  "col_aliases": {
+    "sentence": [
+      "full_sentence",
+      "error_sentence",
+      "new_restored_sentence",
+      "sentence",
+      "input_sentence",
+      "wrong_sentence",
+      "source",
+      "text",
+      "input",
+      "query"
+    ],
+    "error_word": [
+      "最终词",
+      "error_word",
+      "target_word",
+      "homophone",
+      "wrong_word",
+      "typo",
+      "target"
+    ],
+    "original_word": [
+      "原词",
+      "original_word",
+      "orginal_word",
+      "correct_word",
+      "ground_truth",
+      "answer",
+      "label",
+      "original",
+      "word"
+    ]
+  }
+}
